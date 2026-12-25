@@ -68,7 +68,20 @@ const ProjectCard = ({ project, index, isDarkMode }) => {
         {/* Project Content */}
         <div className="p-6">
           <h3 className="text-xl font-medium mb-3 group-hover:text-blue-500 transition-colors">
-            {project.title}
+            {project.link ? (
+              // The ::after covers the whole card, so a click anywhere opens the project.
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 after:absolute after:inset-0"
+              >
+                {project.title}
+                <ExternalLink size={16} aria-hidden="true" />
+              </a>
+            ) : (
+              project.title
+            )}
           </h3>
 
           <p

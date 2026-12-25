@@ -25,6 +25,9 @@ import PROJECT_IMG_4 from "../assets/images/project-4.png";
 import PROJECT_IMG_5 from "../assets/images/project-5.png";
 import PROJECT_IMG_6 from "../assets/images/project-6.png";
 import PROJECT_IMG_7 from "../assets/images/project-7.png";
+import WG_KASSE_IMG from "../assets/images/wg-kasse.webp";
+import ANKOMMEN_IMG from "../assets/images/ankommen.webp";
+import PIPELINE_IMG from "../assets/images/power-batch-pipeline.webp";
 
 export const SKILLS_CATEGORY = [
   {
@@ -87,6 +90,39 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+  {
+    id: 7,
+    title: "wg-kasse",
+    description:
+      "Shared expenses and chores for flatshares, in English and German. Flatmates see who owes whom and settle up in as few transfers as possible. It updates live on every phone and works offline.",
+    image: WG_KASSE_IMG,
+    tags: ["React", "TypeScript", "Fastify", "PostgreSQL", "Docker"],
+    link: "https://wg-kasse.onrender.com",
+    featured: true,
+    category: "Full Stack",
+  },
+  {
+    id: 8,
+    title: "Ankommen",
+    description:
+      "A personal roadmap through Berlin bureaucracy. A short profile becomes an ordered list of steps, from Anmeldung to residence permit, with deadlines and document checklists.",
+    image: ANKOMMEN_IMG,
+    tags: ["Python", "Django", "HTMX", "PostgreSQL", "Azure"],
+    link: "https://github.com/RohanSAnkad/ankommen",
+    featured: true,
+    category: "Web App",
+  },
+  {
+    id: 9,
+    title: "power-batch-pipeline",
+    description:
+      "A batch data backend for a machine learning application, started with one command. It turns about 2 million smart-meter readings into features that are ready for training.",
+    image: PIPELINE_IMG,
+    tags: ["Airflow", "Spark", "HDFS", "PostgreSQL", "Docker"],
+    link: "https://github.com/RohanSAnkad/power-batch-pipeline",
+    featured: true,
+    category: "Data Engineering",
+  },
   {
     id: 1,
     title: "RFID Based Electronic Voting Machine",
